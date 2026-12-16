@@ -1,6 +1,6 @@
 {
   "tarih": "2026-12-16",
-  "uretim_zamani": "2026-12-16T00:38:47.306277Z",
+  "uretim_zamani": "2026-12-16T15:34:19.379823Z",
   "optionpulse": {
     "durum": "dogrulanamadi: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/SPY.json"
   },
